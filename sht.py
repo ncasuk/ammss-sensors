@@ -1,3 +1,5 @@
+#!/usr/bin/env python
+
 import board
 import busio
 import adafruit_sht31d
