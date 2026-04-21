@@ -1,8 +1,16 @@
 # AMMSS Data Acquistion
 
+## Getting the code
+
+Do a `git` clone:
+
+```shell
+git clone https://github.com/ncasuk/ammss-sensors.git
+```
+
 ## Installing the requirements
 
-In your `git` checkout directory:
+In your checkout directory (`ammss-sensors` by default):
 
 ```shell
 python3 -m venv venv --system-site-packages
