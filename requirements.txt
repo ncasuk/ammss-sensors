@@ -1,1 +1,2 @@
 adafruit-circuitpython-mprls
+adafruit-circuitpython-sht31d
