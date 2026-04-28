@@ -1,2 +1,3 @@
 adafruit-circuitpython-mprls
 adafruit-circuitpython-sht31d
+adafruit-circuitpython-bmp280
