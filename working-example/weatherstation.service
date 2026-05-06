@@ -4,7 +4,7 @@ After=multi-user.target
 
 
 [Service]
-ExecStart=/home/student/ammss-sensors/venv/bin/python /home/student/ammss-sensors/working-example/combined-sensor.py
+ExecStart=/home/student/ammss-sensors/ammss/bin/python /home/student/ammss-sensors/working-example/combined-sensor.py
 WorkingDirectory=/home/student/ammss-sensors/output
 StandardOutput=append:/home/student/ammss-sensors/output/log.txt
 StandardError=append:/home/student/ammss-sensors/output/error.txt
